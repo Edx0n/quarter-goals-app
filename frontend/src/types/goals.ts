@@ -1,0 +1,3 @@
+export interface KeyResult { id: string; title: string; current: number; target: number; }
+export interface Objective { id: string; title: string; keyResults: KeyResult[]; }
+export interface GoalStore { objectives: Objective[]; addObjective: (title: string) => void; addKeyResult: (objId: string, title: string, target: number) => void; updateKeyResult: (objId: string, krId: string, current: number) => void; }

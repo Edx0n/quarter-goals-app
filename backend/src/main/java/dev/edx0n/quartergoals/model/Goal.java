@@ -1,0 +1,1 @@
+package dev.edx0n.quartergoals.model; public record Goal(String id, String title, String description, int targetValue, int currentValue) {}

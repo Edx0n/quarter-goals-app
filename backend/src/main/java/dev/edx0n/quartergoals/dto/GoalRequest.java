@@ -1,0 +1,1 @@
+package dev.edx0n.quartergoals.dto; import jakarta.validation.constraints.NotBlank; import jakarta.validation.constraints.Min; public record GoalRequest(@NotBlank String title, String description, @Min(0) int targetValue) {}
